@@ -1,0 +1,14 @@
+.bsod-intro[hidden],.bsod-intro [hidden]{display:none!important}
+.bsod-intro{position:fixed;inset:0;z-index:1000;overflow:auto;background:#162d9c;color:#fff;font:400 16px/1.4 'Lucida Console','Lucida Sans Typewriter','Andale Mono',monospace;letter-spacing:0;outline:none;overscroll-behavior:contain;transition:opacity .24s ease;scrollbar-color:#ffffff80 #162d9c}
+.bsod-shell{width:100%;max-width:1180px;margin:0 auto;min-height:100%;padding:76px clamp(24px,5vw,76px) 42px}
+.bsod-transcript{max-width:980px}.bsod-transcript h1{font:inherit;letter-spacing:0;margin:0 0 25px;min-height:1.45em}.bsod-transcript p{font:inherit;letter-spacing:0;margin:0 0 24px}.bsod-transcript strong{font-weight:400}
+.bsod-file{overflow-wrap:anywhere}.bsod-stop{display:inline-block;min-height:1.4em}.bsod-stop.is-typing:after{content:'▌';color:inherit}
+.bsod-intro a{color:#fff;text-decoration:none}.bsod-contacts a{display:inline-block;border-bottom:1px solid #ffffff66}.bsod-intro a:hover{text-decoration:underline;text-underline-offset:4px}.bsod-intro a:focus-visible,.bsod-skip:focus-visible{outline:1px solid #fff;outline-offset:6px}
+.bsod-actions{display:flex;flex-wrap:wrap;gap:12px 28px;margin:28px 0 0;font:inherit}
+.bsod-signature{font:400 16px/1.5 'Lucida Console','Lucida Sans Typewriter','Andale Mono',monospace;opacity:.55;margin:40px 0 0;letter-spacing:.02em}
+.bsod-skip{position:fixed;top:24px;right:clamp(24px,3.8vw,72px);font:400 16px/1.4 'Lucida Console','Lucida Sans Typewriter','Andale Mono',monospace;color:#fff;opacity:.6;border:0;background:transparent;padding:4px 0;cursor:pointer;z-index:1001}.bsod-skip:hover,.bsod-skip:focus-visible{opacity:1}
+.bsod-intro.is-closing{opacity:0;pointer-events:none}.bsod-sr-only{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+body.bsod-active .floating-cta{visibility:hidden}
+
+@media(max-width:700px){.bsod-intro{font-size:16px;line-height:1.45}.bsod-shell{padding:76px 24px 32px}.bsod-transcript h1,.bsod-transcript p{margin-bottom:22px}.bsod-skip{right:24px;top:21px;font-size:16px}.bsod-actions{display:grid;gap:18px;margin-top:24px;font-size:16px}.bsod-signature{font-size:16px;margin-top:30px}}
+@media(prefers-reduced-motion:reduce){.bsod-intro{transition:none}.bsod-intro[data-state='ready'] .bsod-stop{animation:none}}

@@ -1,0 +1,67 @@
+/* Shared identity: two typefaces, deliberate weight contrast, fewer text layers. */
+.wordmark{font-size:2rem;letter-spacing:-.075em;font-weight:700}
+.site-header nav{font-size:.9375rem}.site-header nav a:hover{font-weight:700}
+.eyebrow{font-size:.875rem;font-weight:700;letter-spacing:.015em;margin-bottom:2.5rem}
+.intro h1{font-weight:700;letter-spacing:-.065em;font-size:clamp(3rem,4.6vw,5.2rem)}
+.intro h1 em{font-weight:400;letter-spacing:-.055em}
+.intro-copy{font-size:1.25rem;line-height:1.6;max-width:25rem;margin:2rem 0 1.5rem}
+.intro{min-height:640px;height:calc(100vh - 96px)}
+.intro-bottom{justify-content:flex-start;gap:1.5rem;position:relative}
+.intro-bottom>a{border:0;border-radius:0;transform:none;background:none;padding:0;border-bottom:1px solid var(--ink);font-size:1rem;font-weight:700}
+.wave-hand{border:0;background:transparent;padding:0;line-height:1;cursor:pointer;transform:rotate(-12deg);font-size:4rem;flex:none}
+.wave-hand:hover{transform:rotate(10deg)}.wave-hand.is-waving{animation:wave .7s ease-in-out}
+.wave-reply{font-size:.875rem;font-weight:700}.wave-reply:empty{display:none}
+@keyframes wave{0%,100%{transform:rotate(-12deg)}25%{transform:rotate(14deg)}50%{transform:rotate(-20deg)}75%{transform:rotate(14deg)}}
+.section-heading h2{font-weight:700;font-size:1rem;letter-spacing:-.015em}
+.work-caption{display:block;padding-top:.875rem}.work-caption h3{font-size:1.1875rem;font-weight:700;letter-spacing:-.03em;line-height:1.25;margin-bottom:.35rem}
+.work-caption p{font-size:.875rem;opacity:.8;line-height:1.4}.work-caption>span{display:none}
+.site-footer{padding:2rem 4vw 5rem;align-items:center}.site-footer>a{font-weight:700}.site-footer>span{font-size:.875rem;opacity:.7}
+.about-top{min-height:0;align-items:start;padding-bottom:4rem}
+.about-title{position:sticky;top:2.5rem}.about-title h1{font-size:clamp(3rem,4.7vw,5.5rem);font-weight:700;letter-spacing:-.06em;line-height:1.08}
+.about-title h1 em{font-weight:400}.hello-hand{font-size:8rem;margin-top:2.5rem}
+.about-copy{max-width:34rem}.about-copy .large{font-size:1.625rem;line-height:1.4;margin-bottom:2rem}
+.about-copy .large strong{font-weight:700}.about-copy p{font-size:1.125rem;line-height:1.65;letter-spacing:-.01em;margin-bottom:1.25rem}
+.about-copy h2{font-size:.9375rem;font-weight:700;margin:2.25rem 0 .75rem;letter-spacing:0}
+.about-row h2{font-size:1rem;font-weight:700}.about-row p{font-size:1.0625rem;line-height:1.6}.about-row strong{font-weight:700}
+.project-content h2{font-weight:700}.project-content h1{font-weight:700}.project-content small{line-height:1.6;display:inline-block}
+/* B: editorial opening, then a full-width spread of moving project covers. */
+body[data-direction=b] .home{display:block}
+body[data-direction=b] .intro{position:relative;height:auto;min-height:0;padding:3rem 5vw 4rem;border-right:0;background:var(--bg)}
+body[data-direction=b] .editorial-hero{display:grid;grid-template-columns:1.7fr 1fr;gap:4vw;align-items:end}
+body[data-direction=b] .intro h1{font-size:clamp(3rem,7.1vw,8.75rem);line-height:1.02}
+body[data-direction=b] .intro h1 em{background:none}
+body[data-direction=b] .hero-aside{max-width:21rem;padding-bottom:.4rem}
+body[data-direction=b] .hero-aside .intro-copy{margin:1.5rem 0;font-size:1.375rem;line-height:1.45}
+body[data-direction=b] .hero-aside .wave-hand{font-size:5rem}
+body[data-direction=b] .hero-aside .wave-reply{display:block;margin-top:.75rem}
+body[data-direction=b] .work{padding:2rem 5vw 4rem;background:var(--bg);border-top:1px solid var(--line)}
+body[data-direction=b] .work-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:3.5rem 2rem}
+body[data-direction=b] .work-card:first-child{grid-column:auto}
+body[data-direction=b] .work-card .work-image{aspect-ratio:16/10}
+body[data-direction=b] .work-caption{display:grid;grid-template-columns:1fr auto;gap:1rem}
+body[data-direction=b] .work-caption h3{font-size:1.5rem}
+body[data-direction=b] .work-caption>span{display:block;font-size:.875rem;opacity:.65;padding-top:3px}
+body[data-direction=b] .archive-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+body[data-direction=b] .archive-grid .work-caption{display:block}
+body[data-direction=b] .archive-grid .work-caption>span{display:none}
+body[data-direction=b] .about-title h1{font-size:clamp(3rem,5.8vw,6.5rem)}
+body[data-direction=b] .about{background:var(--bg)}
+/* C: quiet introduction and a compact, image-led project index. */
+body[data-direction=c] .home{grid-template-columns:38% 62%}
+body[data-direction=c] .intro{padding:3.5rem 3vw 2rem;min-height:650px}
+body[data-direction=c] .intro h1{font-size:clamp(3rem,4.5vw,6rem)}
+body[data-direction=c] .intro h1 em{background:none}
+body[data-direction=c] .intro-copy{font-size:1.125rem;max-width:17rem}
+body[data-direction=c] .work{background:var(--bg);padding:2rem 3vw}
+body[data-direction=c] .work-grid,body[data-direction=c] .archive-grid{display:block}
+body[data-direction=c] .work-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:2rem;align-items:center;padding:1.5rem 0;border-top:1px solid var(--line)}
+body[data-direction=c] .work-card .work-image{grid-column:2;grid-row:1;aspect-ratio:16/10}
+body[data-direction=c] .work-card .work-caption{grid-column:1;grid-row:1;padding:0}
+body[data-direction=c] .work-caption h3{font-size:clamp(1.25rem,1.75vw,2rem);line-height:1.1;margin-bottom:.6rem}
+body[data-direction=c] .section-heading{padding-bottom:.5rem}
+body[data-direction=c] .archive{margin-top:3rem}
+body[data-direction=c] .about-top{grid-template-columns:38% 62%;gap:0}
+body[data-direction=c] .about-copy{border-left:1px solid var(--line);padding-left:4vw;max-width:42rem}
+body[data-direction=c] .about-title h1{font-size:clamp(3rem,4.3vw,5rem)}
+@media(max-width:1000px){.intro h1{font-size:3rem}.intro{min-height:650px}.intro-copy{font-size:1.125rem}.about-title h1{font-size:3.5rem}body[data-direction=b] .work-caption{display:block}body[data-direction=b] .work-caption>span{margin-top:.5rem}body[data-direction=c] .work-card{gap:1rem}body[data-direction=b] .archive-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.wordmark{font-size:1.75rem}.site-header nav{font-size:.875rem}.intro{height:auto;min-height:600px;padding:2.5rem 1.5rem 1.75rem}.intro h1{font-size:clamp(3.25rem,12vw,4.5rem)}.intro-copy{font-size:1.125rem;max-width:25rem}.intro-bottom{margin-top:3rem}.eyebrow{font-size:.875rem;letter-spacing:0;margin-bottom:2rem}.about-title{position:relative;top:0}.about-title h1{font-size:3.5rem}.about-copy{margin-bottom:0}.about-copy .large{font-size:1.5rem}.about-top{padding-bottom:2.5rem}.hello-hand{font-size:5rem;margin-top:1.5rem}.about-copy h2{font-size:1rem}.site-footer{padding:1.75rem 1.5rem 5rem;gap:1rem}body[data-direction=b] .intro{padding:2.5rem 1.5rem 3rem}body[data-direction=b] .editorial-hero{display:block}body[data-direction=b] .intro h1{font-size:3.25rem}body[data-direction=b] .hero-aside{margin-top:2rem;max-width:26rem}body[data-direction=b] .hero-aside .intro-copy{font-size:1.25rem}body[data-direction=b] .work{padding:1.75rem 1.25rem}body[data-direction=b] .work-grid{grid-template-columns:1fr;gap:2.5rem}body[data-direction=b] .work-caption h3{font-size:1.375rem}body[data-direction=c] .home{display:block}body[data-direction=c] .intro{min-height:0;padding:2.5rem 1.5rem 2rem}body[data-direction=c] .intro h1{font-size:3.5rem}body[data-direction=c] .intro-bottom{position:absolute;right:1.5rem;bottom:2rem;margin:0}body[data-direction=c] .intro-bottom .wave-hand{font-size:3rem}body[data-direction=c] .intro-copy{max-width:16rem}body[data-direction=c] .work{padding:1.75rem 1.25rem}body[data-direction=c] .work-card{grid-template-columns:1fr 1.1fr;gap:1rem}body[data-direction=c] .work-caption h3{font-size:1.1875rem}body[data-direction=c] .work-caption p{font-size:.875rem}body[data-direction=c] .about-top{display:block}body[data-direction=c] .about-copy{border:0;padding:0}body[data-direction=c] .about-title{margin-bottom:2rem}}
