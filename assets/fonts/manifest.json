@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "instrumentserif",
+    "files": [
+      "instrumentserif-InstrumentSerif-Italic.ttf",
+      "instrumentserif-InstrumentSerif-Regular.ttf",
+      "instrumentserif-OFL.txt"
+    ],
+    "source": "https://github.com/google/fonts/tree/main/ofl/instrumentserif"
+  },
+  {
+    "slug": "dmserifdisplay",
+    "files": [
+      "dmserifdisplay-DMSerifDisplay-Italic.ttf",
+      "dmserifdisplay-DMSerifDisplay-Regular.ttf",
+      "dmserifdisplay-OFL.txt"
+    ],
+    "source": "https://github.com/google/fonts/tree/main/ofl/dmserifdisplay"
+  },
+  {
+    "slug": "cormorantgaramond",
+    "files": [
+      "cormorantgaramond-CormorantGaramond-Italic[wght].ttf",
+      "cormorantgaramond-CormorantGaramond[wght].ttf",
+      "cormorantgaramond-OFL.txt"
+    ],
+    "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond"
+  },
+  {
+    "slug": "fraunces",
+    "files": [
+      "fraunces-Fraunces-Italic[SOFT,WONK,opsz,wght].ttf",
+      "fraunces-Fraunces[SOFT,WONK,opsz,wght].ttf",
+      "fraunces-OFL.txt"
+    ],
+    "source": "https://github.com/google/fonts/tree/main/ofl/fraunces"
+  },
+  {
+    "slug": "librecaslontext",
+    "files": [
+      "librecaslontext-LibreCaslonText-Italic[wght].ttf",
+      "librecaslontext-LibreCaslonText[wght].ttf",
+      "librecaslontext-OFL.txt"
+    ],
+    "source": "https://github.com/google/fonts/tree/main/ofl/librecaslontext"
+  }
+]
